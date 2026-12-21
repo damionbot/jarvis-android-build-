@@ -1,6 +1,9 @@
 name: Build private Jarvis Android source
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
