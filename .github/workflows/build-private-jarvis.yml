@@ -1,4 +1,4 @@
-# Build the latest Jarvis source from the private overhaul branch (HUD telemetry verification).
+# Build the latest Jarvis source from the private overhaul branch (final HUD and RAM telemetry verification).
 name: Build private Jarvis Android source
 
 on:
