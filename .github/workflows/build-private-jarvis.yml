@@ -116,3 +116,5 @@ jobs:
 # Rebuild trigger: verify camera frame diagnostics from source commit c53934c.
 
 # Rebuild trigger: choose the primary rear camera using sensor pixel-array characteristics.
+
+# Rebuild trigger: inspect actual TextureView bitmap luminance to isolate black frames from composition.
