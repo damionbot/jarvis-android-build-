@@ -75,3 +75,5 @@ jobs:
           "$ANDROID_SDK_ROOT/build-tools/35.0.0/zipalign" -c -v 4 "$APK"
           "$ANDROID_SDK_ROOT/build-tools/35.0.0/apksigner" verify --verbose "$APK"
           test -s "$APK"
+
+# Validation trigger: AR Builder Stage 5 closeout and Stage 6 integration
