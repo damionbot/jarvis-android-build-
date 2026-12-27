@@ -1,4 +1,4 @@
-# Stage 5 validation: sensor-loss watchdog, camera interruption recovery, safe pose rebase and Java 17 compatibility.
+# Stage 5 validation: geometry-preserving rebase, sensor registration guards and safe trace cancellation.
 name: Validate private Jarvis Android source
 
 on:
