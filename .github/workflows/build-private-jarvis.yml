@@ -1,4 +1,4 @@
-# Java 17 / Gradle validation for the private JARVIS Android source, including AR Builder renderer changes.
+# Java 17 / Gradle validation for Stage 4 curved rail geometry, gesture latency, and safety fixes.
 name: Validate private Jarvis Android source
 
 on:
