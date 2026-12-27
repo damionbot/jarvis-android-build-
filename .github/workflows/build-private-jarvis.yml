@@ -122,3 +122,5 @@ jobs:
 # Rebuild trigger: AR Builder front/rear camera selector
 
 # Rebuild trigger: hidden camera input AR workspace update
+
+# Rebuild trigger: ImageReader YUV camera pipeline for UMIDIGI compatibility (source 2bded762).
