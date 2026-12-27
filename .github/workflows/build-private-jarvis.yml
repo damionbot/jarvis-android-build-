@@ -110,3 +110,5 @@ jobs:
           retention-days: 14
 
 # Stage 8: downloadable build artifacts; debug APK is signed with the standard debug key.
+
+# Rebuild trigger: landscape orientation and supported rear-camera preview fix.
