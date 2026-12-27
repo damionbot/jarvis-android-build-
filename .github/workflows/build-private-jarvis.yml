@@ -132,3 +132,5 @@ jobs:
 # Rebuild trigger: compile fix for camera format fallback source 064000e0e66f86ebff920164cb5d4c1884657c86.
 
 # Rebuild trigger: BitmapFactory import fix in source e293a1fb315e40b1db21338a7809fa682f8f8c4a.
+
+# Rebuild trigger: prefer JPEG camera frames and classify dark frames accurately (source b2e293ffedd5ddeb8703cfc430d9792b74bde5a1).
