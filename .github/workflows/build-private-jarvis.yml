@@ -130,3 +130,5 @@ jobs:
 # Camera recovery validation: crop-aware YUV, luminance diagnostics, and JPEG compatibility fallback.
 
 # Rebuild trigger: compile fix for camera format fallback source 064000e0e66f86ebff920164cb5d4c1884657c86.
+
+# Rebuild trigger: BitmapFactory import fix in source e293a1fb315e40b1db21338a7809fa682f8f8c4a.
