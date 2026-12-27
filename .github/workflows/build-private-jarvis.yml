@@ -1,4 +1,4 @@
-# Java 17 / Gradle compatibility validation for the private JARVIS Android source.
+# Java 17 / Gradle validation for the private JARVIS Android source, including AR Builder renderer changes.
 name: Validate private Jarvis Android source
 
 on:
