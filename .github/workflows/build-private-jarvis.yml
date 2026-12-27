@@ -91,4 +91,4 @@ jobs:
           "$ANDROID_SDK_ROOT/build-tools/35.0.0/zipalign" -c -v 4 "$APK"
           "$ANDROID_SDK_ROOT/build-tools/35.0.0/aapt" dump badging "$APK" | grep -F "package: name='com.Damion.Jarvis'"
 
-# Validation trigger: Stage 8 release candidate build and integrity check
+# Validation trigger: release build with documented sideload target SDK lint exception
