@@ -126,3 +126,5 @@ jobs:
 # Rebuild trigger: ImageReader YUV camera pipeline for UMIDIGI compatibility (source 2bded762).
 
 # Rebuild trigger: final ImageReader camera compatibility fixes d9c071045a7914b6346edc19193d850036858826.
+
+# Camera recovery validation: crop-aware YUV, luminance diagnostics, and JPEG compatibility fallback.
