@@ -1,4 +1,4 @@
-# Stage 5 validation: confidence-gated drift correction, resume recalibration, anchored trace points and Java 17 compatibility.
+# Stage 5 validation: sensor-loss watchdog, camera interruption recovery, safe pose rebase and Java 17 compatibility.
 name: Validate private Jarvis Android source
 
 on:
