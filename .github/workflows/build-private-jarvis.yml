@@ -1,4 +1,4 @@
-# Java 17 / Gradle validation for Stage 4 live pinch preview and braced support geometry.
+# Java 17 validation: banked rails, continuous pinch tracing, gesture cancellation and low-end frame pacing.
 name: Validate private Jarvis Android source
 
 on:
