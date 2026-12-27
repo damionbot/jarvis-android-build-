@@ -76,4 +76,4 @@ jobs:
           "$ANDROID_SDK_ROOT/build-tools/35.0.0/apksigner" verify --verbose "$APK"
           test -s "$APK"
 
-# Validation trigger: Stage 7 performance and lifecycle audit
+# Validation trigger: latest Stage 7 camera synchronization refinements
