@@ -1,4 +1,4 @@
-# Java 17 validation: bounded banking, aligned cross ties, pinch tracing and transparent frame cleanup.
+# Stage 5 validation: sensor-relative world anchor, camera visual-motion correction and Java 17 compatibility.
 name: Validate private Jarvis Android source
 
 on:
