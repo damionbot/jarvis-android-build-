@@ -66,7 +66,12 @@ jobs:
         working-directory: source
         run: ./recovered-original/gradlew -p recovered-original :app:testDebugUnitTest --stacktrace
 
-      - name: Verify generated APK integrity (not published)
+      - name: Build release candidate (unsigned, not published)
+        if: success()
+        working-directory: source
+        run: ./recovered-original/gradlew -p recovered-original :app:assembleRelease --stacktrace
+
+      - name: Verify debug APK integrity (validation only)
         if: success()
         working-directory: source
         run: |
@@ -76,4 +81,14 @@ jobs:
           "$ANDROID_SDK_ROOT/build-tools/35.0.0/apksigner" verify --verbose "$APK"
           test -s "$APK"
 
-# Validation trigger: latest Stage 7 camera synchronization refinements
+      - name: Verify release candidate integrity (unsigned, not published)
+        if: success()
+        working-directory: source
+        run: |
+          APK="recovered-original/app/build/outputs/apk/release/app-release-unsigned.apk"
+          test -s "$APK"
+          unzip -t "$APK"
+          "$ANDROID_SDK_ROOT/build-tools/35.0.0/zipalign" -c -v 4 "$APK"
+          "$ANDROID_SDK_ROOT/build-tools/35.0.0/aapt" dump badging "$APK" | grep -F "package: name='com.Damion.Jarvis'"
+
+# Validation trigger: Stage 8 release candidate build and integrity check
