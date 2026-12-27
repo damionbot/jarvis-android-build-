@@ -1,4 +1,4 @@
-# Build the latest Jarvis source from the private overhaul branch (final HUD and RAM telemetry verification).
+# Build the streamlined AI-assistant APK after removing Studio and Holo Lab.
 name: Build private Jarvis Android source
 
 on:
