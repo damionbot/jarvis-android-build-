@@ -120,3 +120,5 @@ jobs:
 # Rebuild trigger: inspect actual TextureView bitmap luminance to isolate black frames from composition.
 
 # Rebuild trigger: AR Builder front/rear camera selector
+
+# Rebuild trigger: hidden camera input AR workspace update
