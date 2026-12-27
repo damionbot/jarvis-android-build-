@@ -1,4 +1,4 @@
-# Stage 5 validation: geometry-preserving rebase, sensor registration guards and safe trace cancellation.
+# Stage 7 validation: demand-driven rendering, lifecycle-safe camera cleanup and tracker shutdown.
 name: Validate private Jarvis Android source
 
 on:
@@ -76,4 +76,4 @@ jobs:
           "$ANDROID_SDK_ROOT/build-tools/35.0.0/apksigner" verify --verbose "$APK"
           test -s "$APK"
 
-# Validation trigger: AR Builder Stage 5 closeout and Stage 6 integration
+# Validation trigger: Stage 7 performance and lifecycle audit
