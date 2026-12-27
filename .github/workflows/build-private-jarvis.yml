@@ -1,5 +1,5 @@
-# Stage 7 validation: demand-driven rendering, lifecycle-safe camera cleanup and tracker shutdown.
-name: Validate private Jarvis Android source
+# Stage 8 delivery: upload installable debug APK and unsigned release candidate.
+name: Validate and package private Jarvis Android source
 
 on:
   push:
@@ -57,7 +57,7 @@ jobs:
           java -version
           ./recovered-original/gradlew -p recovered-original --version
 
-      - name: Compile debug variant (validation only)
+      - name: Compile debug variant
         working-directory: source
         run: ./recovered-original/gradlew -p recovered-original :app:assembleDebug --stacktrace
 
@@ -66,12 +66,12 @@ jobs:
         working-directory: source
         run: ./recovered-original/gradlew -p recovered-original :app:testDebugUnitTest --stacktrace
 
-      - name: Build release candidate (unsigned, not published)
+      - name: Build release candidate (unsigned)
         if: success()
         working-directory: source
         run: ./recovered-original/gradlew -p recovered-original :app:assembleRelease --stacktrace
 
-      - name: Verify debug APK integrity (validation only)
+      - name: Verify debug APK integrity
         if: success()
         working-directory: source
         run: |
@@ -81,7 +81,7 @@ jobs:
           "$ANDROID_SDK_ROOT/build-tools/35.0.0/apksigner" verify --verbose "$APK"
           test -s "$APK"
 
-      - name: Verify release candidate integrity (unsigned, not published)
+      - name: Verify release candidate integrity (unsigned)
         if: success()
         working-directory: source
         run: |
@@ -91,4 +91,22 @@ jobs:
           "$ANDROID_SDK_ROOT/build-tools/35.0.0/zipalign" -c -v 4 "$APK"
           "$ANDROID_SDK_ROOT/build-tools/35.0.0/aapt" dump badging "$APK" | grep -F "package: name='com.Damion.Jarvis'"
 
-# Validation trigger: release build with documented sideload target SDK lint exception
+      - name: Upload installable debug APK
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jarvis-android-debug-installable
+          path: source/recovered-original/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload unsigned release candidate
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jarvis-android-release-unsigned
+          path: source/recovered-original/app/build/outputs/apk/release/app-release-unsigned.apk
+          if-no-files-found: error
+          retention-days: 14
+
+# Stage 8: downloadable build artifacts; debug APK is signed with the standard debug key.
