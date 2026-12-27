@@ -136,3 +136,5 @@ jobs:
 # Rebuild trigger: prefer JPEG camera frames and classify dark frames accurately (source b2e293ffedd5ddeb8703cfc430d9792b74bde5a1).
 
 # Rebuild trigger: direct OpenGL SurfaceTexture camera rendering for AR builder (source 66c5c2b).
+
+# Rebuild trigger: retain SurfaceTexture surface across pause/resume (source 665d955).
