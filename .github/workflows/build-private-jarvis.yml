@@ -1,4 +1,4 @@
-# Java 17 / Gradle validation for Stage 4 curved rail geometry, gesture latency, and safety fixes.
+# Java 17 / Gradle validation for Stage 4 live pinch preview and braced support geometry.
 name: Validate private Jarvis Android source
 
 on:
