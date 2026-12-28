@@ -163,3 +163,5 @@ jobs:
 # Rebuild trigger: persistent sparse 3D world-map fusion and validation tests.
 
 # Rebuild trigger: final 3D point-cloud API and rotated-camera geometry tests.
+
+# Rebuild trigger: fix map integration and validate Stage 4 surface detection/rendering.
