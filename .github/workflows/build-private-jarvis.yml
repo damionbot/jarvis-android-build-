@@ -233,3 +233,5 @@ jobs:
 # Rebuild trigger: provider-neutral AR engine fallback and lifecycle integration.
 
 # Regression review rebuild: close partially initialized AR providers and defer startup to onResume.
+
+# Rebuild trigger: correct portrait camera orientation and remove obstructive AR overlays.
