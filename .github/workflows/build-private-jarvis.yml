@@ -245,3 +245,5 @@ jobs:
 # Rebuild trigger: correct Camera2 clockwise orientation to OpenGL texture-space rotation (source 25729c8).
 
 # Trigger build after ARCameraRenderer compile fix.
+
+# Rebuild trigger: sensorLandscape plus Camera2 display-rotation refresh and removal of preview rotation heuristics.
