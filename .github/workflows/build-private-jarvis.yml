@@ -1,5 +1,6 @@
 # Stage 8 delivery: upload installable debug APK and unsigned release candidate.
 name: Validate and package private Jarvis Android source
+# Validate ARCore runtime compatibility and session startup probe.
 
 on:
   push:
