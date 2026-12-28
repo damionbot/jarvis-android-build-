@@ -157,3 +157,5 @@ jobs:
 # Rebuild trigger: correct pose confidence clamp assertion in unit test.
 
 # Rebuild trigger: JARVIS Stage 3 bounded visual landmark map integration.
+
+# Rebuild trigger: calibrated two-view sparse 3D mapping and camera intrinsics.
