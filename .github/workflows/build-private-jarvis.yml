@@ -165,3 +165,5 @@ jobs:
 # Rebuild trigger: final 3D point-cloud API and rotated-camera geometry tests.
 
 # Rebuild trigger: fix map integration and validate Stage 4 surface detection/rendering.
+
+# Rebuild trigger: gesture-driven anchors and rendered plane-relative world markers.
