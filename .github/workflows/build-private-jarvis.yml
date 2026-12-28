@@ -149,3 +149,5 @@ jobs:
 # Rebuild trigger: Stage 1 native AR visual feature tracking upgrade.
 
 # Rebuild trigger: feature tracker confidence denominator correction.
+
+# Rebuild trigger: native JARVIS IMU sensor-fusion integration.
