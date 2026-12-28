@@ -235,3 +235,5 @@ jobs:
 # Regression review rebuild: close partially initialized AR providers and defer startup to onResume.
 
 # Rebuild trigger: correct portrait camera orientation and remove obstructive AR overlays.
+
+# Rebuild trigger: keep AR camera upright in portrait and centre-crop texture coordinates.
