@@ -185,3 +185,5 @@ jobs:
 # Rebuild trigger: final world-frame geometry pass after stable surface support alignment.
 
 # Rebuild trigger: align trace depth with the anchored ray's camera-space Z.
+
+# Rebuild trigger: atomic camera-pose snapshots for stable world-anchored track rendering.
