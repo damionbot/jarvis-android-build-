@@ -241,3 +241,5 @@ jobs:
 # Rebuild trigger: keep AR camera upright in portrait and centre-crop texture coordinates.
 
 # Rebuild trigger: lock AR Builder to landscape for sideways phone use.
+
+# Rebuild trigger: correct Camera2 clockwise orientation to OpenGL texture-space rotation (source 25729c8).
