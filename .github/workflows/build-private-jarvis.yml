@@ -169,3 +169,5 @@ jobs:
 # Rebuild trigger: gesture-driven anchors and rendered plane-relative world markers.
 
 # Rebuild trigger: preserve triangulated landmark correspondence indices for map integration.
+
+# Source branch: jarvis-full-overhaul. Keep one visual-map frame in flight to prevent stale-frame backlog.
