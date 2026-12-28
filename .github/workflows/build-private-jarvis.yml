@@ -229,3 +229,5 @@ jobs:
 # Rebuild trigger: strengthen invalid-pose regression test with valid reconstructed landmarks.
 
 # Rebuild trigger: reject malformed IMU matrices at the reconstruction solver boundary.
+
+# Rebuild trigger: provider-neutral AR engine fallback and lifecycle integration.
