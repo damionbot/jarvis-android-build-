@@ -215,3 +215,5 @@ jobs:
 # Stage 8 JVM JSON test runtime dependency 223c98b9155e6227445326083c8e6db913819e14
 
 # Stage 8 transactional map restore validation 2026-12-28
+
+# Stage 8 low-confidence map protection and pose validation 2026-12-28
