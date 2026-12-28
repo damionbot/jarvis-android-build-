@@ -138,3 +138,5 @@ jobs:
 # Rebuild trigger: direct OpenGL SurfaceTexture camera rendering for AR builder (source 66c5c2b).
 
 # Rebuild trigger: retain SurfaceTexture surface across pause/resume (source 665d955).
+
+# Rebuild trigger: higher-resolution GPU preview stream and SurfaceTexture transform correction.
