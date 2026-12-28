@@ -181,3 +181,5 @@ jobs:
 # Rebuild trigger: final calibrated ray projection and world-space track geometry validation.
 
 # Rebuild trigger: world-stable track cross-sections, rails, ties, and surface-normal support geometry.
+
+# Rebuild trigger: final world-frame geometry pass after stable surface support alignment.
