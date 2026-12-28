@@ -205,3 +205,5 @@ jobs:
 # Rebuild trigger: save the map on pause and retain the restored map on resume.
 
 # Tracking stability validation trigger
+
+# Rebuild trigger: restrict 3D relocalization refinement to affine-verified feature inliers.
