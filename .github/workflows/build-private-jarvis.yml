@@ -159,3 +159,5 @@ jobs:
 # Rebuild trigger: JARVIS Stage 3 bounded visual landmark map integration.
 
 # Rebuild trigger: calibrated two-view sparse 3D mapping and camera intrinsics.
+
+# Rebuild trigger: persistent sparse 3D world-map fusion and validation tests.
