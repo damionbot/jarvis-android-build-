@@ -183,3 +183,5 @@ jobs:
 # Rebuild trigger: world-stable track cross-sections, rails, ties, and surface-normal support geometry.
 
 # Rebuild trigger: final world-frame geometry pass after stable surface support alignment.
+
+# Rebuild trigger: align trace depth with the anchored ray's camera-space Z.
