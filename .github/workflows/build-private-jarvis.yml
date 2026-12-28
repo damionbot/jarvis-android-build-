@@ -167,3 +167,5 @@ jobs:
 # Rebuild trigger: fix map integration and validate Stage 4 surface detection/rendering.
 
 # Rebuild trigger: gesture-driven anchors and rendered plane-relative world markers.
+
+# Rebuild trigger: preserve triangulated landmark correspondence indices for map integration.
