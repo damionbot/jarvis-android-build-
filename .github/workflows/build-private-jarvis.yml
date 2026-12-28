@@ -231,3 +231,5 @@ jobs:
 # Rebuild trigger: reject malformed IMU matrices at the reconstruction solver boundary.
 
 # Rebuild trigger: provider-neutral AR engine fallback and lifecycle integration.
+
+# Regression review rebuild: close partially initialized AR providers and defer startup to onResume.
