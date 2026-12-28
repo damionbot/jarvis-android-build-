@@ -155,3 +155,5 @@ jobs:
 # Rebuild trigger: reset inertial fusion state on AR lifecycle resume.
 
 # Rebuild trigger: correct pose confidence clamp assertion in unit test.
+
+# Rebuild trigger: JARVIS Stage 3 bounded visual landmark map integration.
