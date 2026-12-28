@@ -207,3 +207,5 @@ jobs:
 # Tracking stability validation trigger
 
 # Rebuild trigger: restrict 3D relocalization refinement to affine-verified feature inliers.
+
+# Rebuild trigger: validate sparse-map and anchor persistence restoration hardening.
