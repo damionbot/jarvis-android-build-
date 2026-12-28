@@ -171,3 +171,5 @@ jobs:
 # Rebuild trigger: preserve triangulated landmark correspondence indices for map integration.
 
 # Source branch: jarvis-full-overhaul. Run visual-map reconstruction on a dedicated worker and keep one frame in flight.
+
+# Rebuild trigger: world-anchored coaster geometry, stable-surface start anchors, and pose-transform tests.
