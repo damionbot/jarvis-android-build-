@@ -193,3 +193,5 @@ jobs:
 # Rebuild trigger: reject stale camera/IMU sources and expose reliable tracking-loss states.
 
 # Rebuild trigger: validate keyframe descriptor storage and visual relocalization candidate search.
+
+# Rebuild trigger: geometric verification of visual relocalization matches and false-match rejection.
