@@ -170,4 +170,4 @@ jobs:
 
 # Rebuild trigger: preserve triangulated landmark correspondence indices for map integration.
 
-# Source branch: jarvis-full-overhaul. Keep one visual-map frame in flight to prevent stale-frame backlog.
+# Source branch: jarvis-full-overhaul. Run visual-map reconstruction on a dedicated worker and keep one frame in flight.
