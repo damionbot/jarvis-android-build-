@@ -153,3 +153,5 @@ jobs:
 # Rebuild trigger: native JARVIS IMU sensor-fusion integration.
 
 # Rebuild trigger: reset inertial fusion state on AR lifecycle resume.
+
+# Rebuild trigger: correct pose confidence clamp assertion in unit test.
