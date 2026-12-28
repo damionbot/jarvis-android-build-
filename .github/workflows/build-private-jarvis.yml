@@ -161,3 +161,5 @@ jobs:
 # Rebuild trigger: calibrated two-view sparse 3D mapping and camera intrinsics.
 
 # Rebuild trigger: persistent sparse 3D world-map fusion and validation tests.
+
+# Rebuild trigger: final 3D point-cloud API and rotated-camera geometry tests.
