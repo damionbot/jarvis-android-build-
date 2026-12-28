@@ -197,3 +197,5 @@ jobs:
 # Rebuild trigger: geometric verification of visual relocalization matches and false-match rejection.
 
 # Rebuild trigger: seeded 3D camera pose refinement and confidence-gated pose tests.
+
+# Rebuild trigger: integrate saved-keyframe 3D landmark correspondences with verified camera pose recovery.
