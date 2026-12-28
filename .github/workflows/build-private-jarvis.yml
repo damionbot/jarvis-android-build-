@@ -237,3 +237,5 @@ jobs:
 # Rebuild trigger: correct portrait camera orientation and remove obstructive AR overlays.
 
 # Rebuild trigger: keep AR camera upright in portrait and centre-crop texture coordinates.
+
+# Rebuild trigger: lock AR Builder to landscape for sideways phone use.
