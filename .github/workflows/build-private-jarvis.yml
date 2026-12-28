@@ -221,3 +221,5 @@ jobs:
 # Stage 8 keyframe-to-3D-landmark referential integrity 2026-12-28
 
 # Retry Stage 8 keyframe integrity validation after duplicate helper fix.
+
+# Rebuild trigger: reject uncertain AR frames from landmark and keyframe state.
