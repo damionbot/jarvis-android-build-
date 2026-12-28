@@ -189,3 +189,5 @@ jobs:
 # Rebuild trigger: atomic camera-pose snapshots for stable world-anchored track rendering.
 
 # Rebuild trigger: snapshot one camera pose per rendered frame to prevent mixed-pose geometry jitter.
+
+# Rebuild trigger: reject stale camera/IMU sources and expose reliable tracking-loss states.
