@@ -203,3 +203,5 @@ jobs:
 # Rebuild trigger: native AR sparse map, keyframes and anchors now persist across Activity pauses.
 
 # Rebuild trigger: save the map on pause and retain the restored map on resume.
+
+# Tracking stability validation trigger
