@@ -151,3 +151,5 @@ jobs:
 # Rebuild trigger: feature tracker confidence denominator correction.
 
 # Rebuild trigger: native JARVIS IMU sensor-fusion integration.
+
+# Rebuild trigger: reset inertial fusion state on AR lifecycle resume.
