@@ -223,3 +223,5 @@ jobs:
 # Retry Stage 8 keyframe integrity validation after duplicate helper fix.
 
 # Rebuild trigger: reject uncertain AR frames from landmark and keyframe state.
+
+# Rebuild trigger: sanitize AR confidence/timestamps and reject malformed world rotations.
