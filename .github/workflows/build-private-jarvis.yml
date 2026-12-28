@@ -143,3 +143,5 @@ jobs:
 # Rebuild trigger: higher-resolution GPU preview stream and SurfaceTexture transform correction.
 
 # Rebuild trigger: optional ARCore SDK foundation and device-compatible manifest.
+
+# Rebuild trigger: JARVIS native AR Stage 1 capability inventory, pose contract, and provider foundation.
