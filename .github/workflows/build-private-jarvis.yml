@@ -209,3 +209,5 @@ jobs:
 # Rebuild trigger: restrict 3D relocalization refinement to affine-verified feature inliers.
 
 # Rebuild trigger: validate sparse-map and anchor persistence restoration hardening.
+
+# Stage 8 anchor restore constructor correction 086ca751bd329872a88385ab3deaaa3616bc12b3
