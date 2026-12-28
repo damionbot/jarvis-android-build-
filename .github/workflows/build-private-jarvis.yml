@@ -225,3 +225,5 @@ jobs:
 # Rebuild trigger: reject uncertain AR frames from landmark and keyframe state.
 
 # Rebuild trigger: sanitize AR confidence/timestamps and reject malformed world rotations.
+
+# Rebuild trigger: strengthen invalid-pose regression test with valid reconstructed landmarks.
