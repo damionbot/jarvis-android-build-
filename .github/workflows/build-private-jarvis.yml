@@ -179,3 +179,5 @@ jobs:
 # Rebuild trigger: calibrated ray-to-plane anchor placement and exact world-coordinate anchor tests.
 
 # Rebuild trigger: final calibrated ray projection and world-space track geometry validation.
+
+# Rebuild trigger: world-stable track cross-sections, rails, ties, and surface-normal support geometry.
