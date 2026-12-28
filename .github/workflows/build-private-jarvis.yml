@@ -219,3 +219,5 @@ jobs:
 # Stage 8 low-confidence map protection and pose validation 2026-12-28
 
 # Stage 8 keyframe-to-3D-landmark referential integrity 2026-12-28
+
+# Retry Stage 8 keyframe integrity validation after duplicate helper fix.
