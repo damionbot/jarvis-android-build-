@@ -201,3 +201,5 @@ jobs:
 # Rebuild trigger: integrate saved-keyframe 3D landmark correspondences with verified camera pose recovery.
 
 # Rebuild trigger: native AR sparse map, keyframes and anchors now persist across Activity pauses.
+
+# Rebuild trigger: save the map on pause and retain the restored map on resume.
