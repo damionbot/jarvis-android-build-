@@ -211,3 +211,5 @@ jobs:
 # Rebuild trigger: validate sparse-map and anchor persistence restoration hardening.
 
 # Stage 8 anchor restore constructor correction 086ca751bd329872a88385ab3deaaa3616bc12b3
+
+# Stage 8 JVM JSON test runtime dependency 223c98b9155e6227445326083c8e6db913819e14
