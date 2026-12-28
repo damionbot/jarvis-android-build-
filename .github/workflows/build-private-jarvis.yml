@@ -48,7 +48,7 @@ jobs:
       - name: Configure Android SDK path
         working-directory: source
         run: |
-          printf 'sdk.dir=%s\nndk.dir=%s\n' "$ANDROID_SDK_ROOT" "$ANDROID_SDK_ROOT/ndk-bundle" > recovered-original/local.properties
+          printf 'sdk.dir=%s\\nndk.dir=%s\\n' "$ANDROID_SDK_ROOT" "$ANDROID_SDK_ROOT/ndk-bundle" > recovered-original/local.properties
           chmod +x recovered-original/gradlew
 
       - name: Confirm Java and Gradle versions
@@ -140,3 +140,5 @@ jobs:
 # Rebuild trigger: retain SurfaceTexture surface across pause/resume (source 665d955).
 
 # Rebuild trigger: higher-resolution GPU preview stream and SurfaceTexture transform correction.
+
+# Rebuild trigger: optional ARCore SDK foundation and device-compatible manifest.
