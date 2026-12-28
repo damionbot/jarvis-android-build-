@@ -191,3 +191,5 @@ jobs:
 # Rebuild trigger: snapshot one camera pose per rendered frame to prevent mixed-pose geometry jitter.
 
 # Rebuild trigger: reject stale camera/IMU sources and expose reliable tracking-loss states.
+
+# Rebuild trigger: validate keyframe descriptor storage and visual relocalization candidate search.
