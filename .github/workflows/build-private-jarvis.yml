@@ -259,3 +259,5 @@ jobs:
 # Camera matrix diagnostic rebuild
 
 # Rebuild trigger: lock AR Builder to the stock-camera portrait reference orientation.
+
+# Rebuild trigger: apply one explicit 90-degree clockwise rear-camera preview correction.
