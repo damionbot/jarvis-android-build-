@@ -251,3 +251,5 @@ jobs:
 # Rebuild trigger: fix SurfaceTexture transform composition, landscape FILL_CENTER crop, unmirrored rear feed, and low-latency YUV analysis.
 
 # Rebuild trigger: display-space FILL_CENTER crop before inverse sensor rotation + live sensor/display/stream telemetry.
+
+# Rebuild trigger: prevent tiny aspect-matched preview streams; log supported sizes and raw SurfaceTexture UV transform.
