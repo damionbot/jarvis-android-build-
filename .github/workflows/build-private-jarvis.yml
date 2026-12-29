@@ -257,3 +257,5 @@ jobs:
 # Rebuild trigger: capture one-frame SurfaceTexture, display, and shader-combined matrices for camera orientation audit.
 
 # Camera matrix diagnostic rebuild
+
+# Rebuild trigger: lock AR Builder to the stock-camera portrait reference orientation.
