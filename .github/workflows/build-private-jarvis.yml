@@ -249,3 +249,5 @@ jobs:
 # Rebuild trigger: sensorLandscape plus Camera2 display-rotation refresh and removal of preview rotation heuristics.
 
 # Rebuild trigger: fix SurfaceTexture transform composition, landscape FILL_CENTER crop, unmirrored rear feed, and low-latency YUV analysis.
+
+# Rebuild trigger: display-space FILL_CENTER crop before inverse sensor rotation + live sensor/display/stream telemetry.
