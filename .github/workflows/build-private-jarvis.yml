@@ -255,3 +255,5 @@ jobs:
 # Rebuild trigger: prevent tiny aspect-matched preview streams; log supported sizes and raw SurfaceTexture UV transform.
 
 # Rebuild trigger: capture one-frame SurfaceTexture, display, and shader-combined matrices for camera orientation audit.
+
+# Camera matrix diagnostic rebuild
