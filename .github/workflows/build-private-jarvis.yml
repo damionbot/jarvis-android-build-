@@ -261,3 +261,5 @@ jobs:
 # Rebuild trigger: lock AR Builder to the stock-camera portrait reference orientation.
 
 # Rebuild trigger: apply one explicit 90-degree clockwise rear-camera preview correction.
+
+# Rebuild trigger: clean native Camera2 orientation baseline; sensorLandscape and no manual texture quarter-turn (source 2dfee0a).
