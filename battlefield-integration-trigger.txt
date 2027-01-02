@@ -1,3 +1,3 @@
-Battlefield integration compile validation.
+Battlefield integration validation.
 Source branch: jarvis-full-overhaul
-Latest source commit: 21be284638c1d9a64eca220a6993f4bf3fe828c7
+Latest source commit: 06d24fe0503f46a196e3dfacbcac4d58db4a6418
