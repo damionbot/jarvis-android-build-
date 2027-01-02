@@ -1,1 +1,1 @@
-Restore JARVIS 3D camera mapping engine and connect rear Camera2 live battlefield pipeline. Source branch: jarvis-full-overhaul. Validation build.
+Rebuild after fixing escaped newlines in 3D camera battlefield integration. Source branch: jarvis-full-overhaul.
