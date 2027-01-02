@@ -1,3 +1,1 @@
-Battlefield integration validation.
-Source branch: jarvis-full-overhaul
-Latest source commit: 06d24fe0503f46a196e3dfacbcac4d58db4a6418
+Restore JARVIS 3D camera mapping engine and connect rear Camera2 live battlefield pipeline. Source branch: jarvis-full-overhaul. Validation build.
