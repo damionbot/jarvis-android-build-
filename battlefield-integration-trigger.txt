@@ -1,0 +1,1 @@
+Build trigger for JARVIS tabletop Mixed Reality battlefield integration. Source branch: jarvis-full-overhaul. Latest source commit: 589d46037e4b40d48164255ebca686889f450b8d
