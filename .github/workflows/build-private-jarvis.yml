@@ -265,3 +265,5 @@ jobs:
 # Rebuild trigger: clean native Camera2 orientation baseline; sensorLandscape and no manual texture quarter-turn (source 2dfee0a).
 
 # Rebuild trigger: portrait-first camera orientation baseline.
+
+# Rebuild trigger: portrait-locked rear-camera preview with native sensor rotation.
